@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
 ## Q1 — Visualize the Relationship {#q1a}
 Using the `marketing_A.csv` dataset:
 
-Does the plot suggest a linear relationship?
+Does the scatterplot suggest a positive linear relationship between ad spend and sales?
 ```{webr}
 quiz <- read.csv("marketing_A.csv") 
 plot(quiz$ad_spend, quiz$sales,
@@ -56,7 +56,7 @@ abline(lm(sales ~ ad_spend, data = quiz), col = "blue")
 ## Q1 — Visualize the Relationship {#q1b}
 Using the `marketing_B.csv` dataset:
 
-Does the plot suggest a linear relationship?
+Does the scatterplot suggest a positive linear relationship between ad spend and sales?
 ```{webr}
 quiz <- read.csv("marketing_B.csv") 
 plot(quiz$ad_spend, quiz$sales,
