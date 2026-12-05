@@ -200,34 +200,34 @@ summary(model)
 
 Using the `marketing_A.csv` dataset:
 
-Which of the following best interprets the coefficient of determination (R-squared) from the fitted regression model?
+Which of the following best interprets the coefficient of determination (R-squared, $R^2$) from the fitted regression model?
 
 ```{webr}
 #| echo: false
 #| output: false
-# A. About R-squared% of the variation in ad spend is explained by sales
-# B. About R-squared% of the variation in sales is explained by ad spend
-# C. About R-squared% of the variation in sales is caused by ad spend
-# D. About R-squared% of the variation in ad spend is caused by sales
+# A. About (R² × 100)% of the variation in ad spend is explained by sales
+# B. About (R² × 100)% of the variation in sales is explained by ad spend
+# C. About (R² × 100)% of the variation in sales is caused by ad spend
+# D. About (R² × 100)% of the variation in ad spend is caused by sales
 
-# Answer: B. About R-squared% of the variation in sales is explained by ad spend
+# Answer: B. About (R² × 100)% of the variation in sales is explained by ad spend
 ```
 
 ## Q5 - Interpret R-squared {#q5b}
 
 Using the `marketing_B.csv` dataset:
 
-Which of the following best interprets the coefficient of determination (R-squared) from the fitted regression model?
+Which of the following best interprets the coefficient of determination (R-squared, $R^2$) from the fitted regression model?
 
 ```{webr}
 #| echo: false
 #| output: false
-# A. About R-squared% of the variation in ad spend is explained by sales
-# B. About R-squared% of the variation in sales is explained by ad spend
-# C. About R-squared% of the variation in sales is caused by ad spend
-# D. About R-squared% of the variation in ad spend is caused by sales
+# A. About (R² × 100)% of the variation in ad spend is explained by sales
+# B. About (R² × 100)% of the variation in sales is explained by ad spend
+# C. About (R² × 100)% of the variation in sales is caused by ad spend
+# D. About (R² × 100)% of the variation in ad spend is caused by sales
 
-# Answer: B. About R-squared% of the variation in sales is explained by ad spend
+# Answer: B. About (R² × 100)% of the variation in sales is explained by ad spend
 ```
 
 ## Q6 - Correlation Coefficient R {#q6a}
