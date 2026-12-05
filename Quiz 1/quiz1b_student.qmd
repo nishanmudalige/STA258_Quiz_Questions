@@ -36,9 +36,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 ## Q1 — Getting an Element of a Vector by Index {#q1}
-
+The variable `my_vec` is a predefined vector.
 What is the element at index 100 of `my_vec`?
-
 ```{webr}
 #| echo: false
 set.seed(1)
