@@ -204,7 +204,7 @@ Compute the p-value for the comparison between fertilizers **B** and **D**.
 ```{webr}
 crop <- read.csv("crop_fertilizer_2.csv")
 
-pairwise.t.test(____, ____, p.adjust.method = ____")
+pairwise.t.test(____, ____, p.adjust.method = ____)
 ```
 
 ```{webr}
