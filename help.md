@@ -11,7 +11,6 @@
 - [Adding files](#adding-files)
 - [Required Extensions and Question Display](#required-extensions-and-question-display)
 - [JavaScript for Question Display](#javascript-for-question-display)
-- [Supressing Library Import Output](#supressing-library-import-output)
 - [Questions and Student Code](#questions-and-student-code)
 - [Adding Questions and Question Bank](#adding-questions-and-question-bank)
 - [Question Randomization Methods](#question-randomization-methods)
@@ -174,19 +173,6 @@ How it works:
 - The page title and section titles are also hidden for a cleaner embedded view in Quercus
 
 This allows a single `.qmd` file to contain multiple questions while displaying only one question at a time inside an iframe.
-
-## Supressing Library Import Output
-
-To hide/supress library imports, nest the library calls inside `suppressMessages`. For example in a webR block,
-
-```html
-#| echo: false
-invisible(capture.output({
-  suppressMessages(library(ggplot2))
-  suppressMessages(library(skimr))
-}))
-```
-This code block supresses messages while importing the libraries ggplot2 and skimr.
 
 ## Questions and Student Code
 
