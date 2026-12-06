@@ -91,6 +91,12 @@ What is the maximum load time on the 9th month (September)?
 
 Hint: You may find the tapply() function helpful.
 ```{webr}
+#| echo: false
+#| output: false
+load_data$month <- factor(load_data$month, levels = month.abb)
+```
+
+```{webr}
 
 ```
 

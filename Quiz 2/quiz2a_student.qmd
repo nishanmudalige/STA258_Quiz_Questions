@@ -91,6 +91,12 @@ What is the mean study hours in April?
 
 Hint: You may find the `tapply()` function helpful.
 ```{webr}
+#| echo: false
+#| output: false
+study_data$month <- factor(study_data$month, levels = month.abb)
+```
+
+```{webr}
 
 ```
 
