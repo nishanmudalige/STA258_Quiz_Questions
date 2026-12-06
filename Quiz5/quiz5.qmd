@@ -84,8 +84,8 @@ t.test(height_df$fertilizer_b, height_df$fertilizer_a, var.equal = TRUE, conf.le
 Using dataset `snacks.csv`, compute a 85% two-sided confidence interval for $p_{B} - p_{A}$.
 ```{webr}
 snacks_df <- read.csv('snacks.csv')
-x1 <- sum(snacks_df$snack == ___ , snacks_df$results == ___)
-x2 <- sum(___ , ___)
+x1 <- sum(snacks_df$snack == ___ & snacks_df$results == ___)
+x2 <- sum(___ & ___)
 n1 <- ___
 n2 <- ___
 
@@ -107,8 +107,8 @@ prop.test(x = c(x1, x2), n = c(n1, n2), conf.level = 0.85, correct = FALSE)
 Using the dataset `cars_safety.csv`, compute a 80% two-sided confidence interval for $p_{X} - p_{Y}$.
 ```{webr}
 safety_df <- read.csv('cars_safety.csv')
-x1 <- sum(safety_df$model == ___ , safety_df$passed == ___)
-x2 <- sum(___ , ___)
+x1 <- sum(safety_df$model == ___ & safety_df$passed == ___)
+x2 <- sum(___ & ___)
 n1 <- ___
 n2 <- ___
 
@@ -126,7 +126,7 @@ prop.test(x = c(x1, x2), n = c(n1, n2), conf.level = 0.80, correct = FALSE)
 ```
 
 ## Q3 — Ratio of Variances {#q3a}
-Using the dataset `braking_dist.csv`, compute a 90% confidence interval for the ratio of variances $\sigma_{X} / \sigma_{Y}$.
+Using the dataset `braking_dist.csv`, compute a 90% confidence interval for the ratio of variances $\sigma^2_{A} / \sigma^2_{B}$.
 ```{webr}
 brake_df <- read.csv('braking_dist.csv')
 x <- brake_df$___[brake_df$___ == "X"]
@@ -145,7 +145,7 @@ var.test(x, y, conf.level = 0.90)
 
 ## Q3 — Ratio of Variances {#q3b}
 
-Using the dataset `efficiency.csv`, compute a 90% confidence interval for the ratio of variances $\sigma_{A} / \sigma_{B}$.
+Using the dataset `efficiency.csv`, compute a 90% confidence interval for the ratio of variances $\sigma^2_{A} / \sigma^2_{B}$.
 ```{webr}
 efficiency_df <- read.csv('efficiency.csv')
 a <- efficiency_df$___[efficiency_df$___ == "A"]
@@ -203,7 +203,7 @@ A fitness study wants to compare the resting blood pressure (in mmHg) between th
 **No Exercise (A):** 130, 135, 128, 132, 136 \
 **Exercise (B):** 120, 125, 118, 122, 124
 
-Assume the population standard variances are known to be: $\sigma_{A} = 4$ mmHg and $\sigma_{B} = 3$ mmHg.
+Assume the population standard deviations are known to be: $\sigma_{A} = 4$ mmHg and $\sigma_{B} = 3$ mmHg.
 Compute a 85% confidence interval for the mean difference in blood pressure ($\mu_{B} - \mu_{A}$).
 ```{webr}
 A <- c(130, 135, 128, 132, 136)
@@ -236,7 +236,7 @@ A fitness study wants to compare the resting blood pressure (in mmHg) between th
 **No Exercise (A):** 130, 145, 128, 138, 142 \
 **Exercise (B):** 118, 125, 120, 122, 127
 
-Assume the population standard variances are known to be: $\sigma_{A} = 7$ mmHg and $\sigma_{B} = 5$ mmHg.
+Assume the population standard deviations are known to be: $\sigma_{A} = 7$ mmHg and $\sigma_{B} = 5$ mmHg.
 Compute a 90% confidence interval for the mean difference in blood pressure ($\mu_{B} - \mu_{A}$).
 ```{webr}
 A <- c(130, 145, 128, 138, 142)

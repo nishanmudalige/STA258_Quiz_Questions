@@ -107,7 +107,7 @@ coef(model)
 ```
 
 ## Q3 — Predict {#q3a}
-Using the dataset `health_metrics.csv`, predict the systolic blood pressure for when $\text{sodium} = 2000$. 
+Using the dataset `health_metrics.csv`, predict the systolic blood pressure (sbp) for when $\text{sodium} = 2000$. 
 
 Hint: use `predict` or use $\beta_{0}$ and $\beta_{1}$ to calculate it by hand.
 ```{webr}
@@ -125,7 +125,7 @@ predict(model, newdata = data.frame(sodium=2000))
 ```
 
 ## Q3 — Predict {#q3b}
-Using the dataset `health_metrics.csv`, predict the diabetes progression for when $\text{bmi} = 23$. 
+Using the dataset `health_metrics.csv`, predict  the systolic blood pressure (sbp) for when $\text{bmi} = 23$. 
 
 Hint: use `predict` or use $\beta_{0}$ and $\beta_{1}$ to calculate it by hand.
 ```{webr}

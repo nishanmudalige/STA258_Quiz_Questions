@@ -86,7 +86,7 @@ t.test(air_df$residential_street, air_df$highway, var.equal = FALSE, conf.level 
 A researcher wants to determine whether mean PM2.5 levels differ between two parks (`park_A` and `park_B`).
 Now assume the population variances are known to be $\sigma_{park_A}^2 = \sigma_{park_B}^2 = 9.25$.
 
-Using the dataset `air_quality.csv`, conduct a two-sample z-test at the 2% significance level. Compute the p-value and and determine if there is sufficient evidence to reject the null.
+Using the dataset `air_quality.csv`, conduct a two-sample z-test at the 2% significance level. Compute the p-value and determine if there is sufficient evidence to reject the null.
 
 ```{webr}
 air_df <- read.csv("air_quality.csv")
@@ -110,7 +110,7 @@ z <- (mean1 - mean2) / sqrt(var1/50 + var2/50)
 A researcher wants to determine whether mean PM2.5 levels differ between a residential street (`residential_street`) and a highway (`highway`).
 Now assume the population variances are known to be $\sigma_{residential}^2 = 6.0$ and $\sigma_{highway}^2 = 140$.
 
-Using the dataset `air_quality.csv`, conduct a two-sample z-test at the 3% significance level. Compute the p-value and and determine if there is sufficient evidence to reject the null.
+Using the dataset `air_quality.csv`, conduct a two-sample z-test at the 3% significance level. Compute the p-value and determine if there is sufficient evidence to reject the null.
 
 ```{webr}
 air_df <- read.csv("air_quality.csv")

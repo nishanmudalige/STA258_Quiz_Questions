@@ -62,7 +62,7 @@ Hint: Use `mean()` and `sd()` to find the mean and standard deviation, and then 
 
 ## Q1 — Standard Normal One-sided Probabilities {#q1b}
 
-Using the dataset `scores.csv`, compute the probability that a random student scored above 80 in English. 
+Using the dataset `scores.csv`, compute the probability that a random student scored above 70 in English. 
 Hint: Use `mean()` and `sd()` to find the mean and standard deviation, and then use `pnorm`. Also recall that `pnorm` gives the area to the left; what do we need to do to get the area to the right?
 
 ```{webr}
@@ -125,10 +125,10 @@ Hint: Use `mean()` and `sd()` to find the sample mean and sample standard deviat
 #| echo: false
 # solution
 # df <- read.csv('task_times.csv')
-# mean <- mean(df$task1)
-# sd <- sd(df$task1)
+# xbar <- mean(df$task1)
+# st_dev <- sd(df$task1)
 # n <- 25
-# t <- (42 - mean) / (sd / sqrt(n))
+# t <- (42 - xbar) / (st_dev / sqrt(n))
 # pt(t, n-1)
 
 ```
@@ -147,10 +147,10 @@ Hint: Use `mean()` and `sd()` to find the sample mean and sample standard deviat
 #| echo: false
 # solution
 # df <- read.csv('task_times.csv')
-# mean <- mean(df$task2)
-# sd <- sd(df$task2)
+# xbar <- mean(df$task2)
+# st_dev <- sd(df$task2)
 # n <- 25
-# t <- (49.5 - mean) / (sd / sqrt(n))
+# t <- (49.5 - xbar) / (st_dev / sqrt(n))
 # pt(t, n-1)
 
 ```
