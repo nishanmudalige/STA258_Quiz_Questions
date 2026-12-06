@@ -14,7 +14,6 @@ resources:
 ---
 
 {{< include /_extensions/r-wasm/live/_knitr.qmd >}}
-{{< include /_extensions/r-wasm/live/_gradethis.qmd >}}
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
@@ -37,13 +36,6 @@ document.addEventListener("DOMContentLoaded", () => {
     .forEach(h => h.style.display = "none");
 });
 </script>
-```{webr}
-#| echo: false
-invisible(capture.output({
-  suppressMessages(library(ggplot2))
-  suppressMessages(library(skimr))
-}))
-```
 ## Q1 — Two-sided Confidence Interval {#q1a}
 
 Using the dataset `plant_yield.csv`, use the `boxplot` command to determine whether we can assume equal variances, and compute a 99% two-sided confidence interval for $\mu_{A} - \mu_{B}$ for the yield. 

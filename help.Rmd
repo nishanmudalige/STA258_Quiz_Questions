@@ -122,15 +122,6 @@ Each quiz `.qmd` file should include the following line near the top of the file
 Purpose:
 - `_knitr.qmd` enables execution of R code blocks in the browser using WebR
 
-### Optional Extension
-
-The following extension is included in some quizzes:
-
-`{{< include /_extensions/r-wasm/live/_gradethis.qmd >}}`
-
-- `_gradethis.qmd` enables automatic grading and feedback for student answers
-- This is optional and may not be used in all quizzes
-
 ### Defining Question IDs
 
 Each question must have a unique section ID. For example:
@@ -165,7 +156,6 @@ resources:
 ---
 
 {{< include /_extensions/r-wasm/live/_knitr.qmd >}}
-{{< include /_extensions/r-wasm/live/_gradethis.qmd >}}
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
