@@ -23,7 +23,6 @@ output:
 <!-- - [Adding files](#adding-files) -->
 <!-- - [Required Extensions and Question Display](#required-extensions-and-question-display) -->
 <!-- - [JavaScript for Question Display](#javascript-for-question-display) -->
-<!-- - [Supressing Library Import Output](#supressing-library-import-output) -->
 <!-- - [Questions and Student Code](#questions-and-student-code) -->
 <!-- - [Adding Questions and Question Bank](#adding-questions-and-question-bank) -->
 <!-- - [Question Randomization Methods](#question-randomization-methods) -->
@@ -122,15 +121,6 @@ Each quiz `.qmd` file should include the following line near the top of the file
 Purpose:
 - `_knitr.qmd` enables execution of R code blocks in the browser using WebR
 
-### Optional Extension
-
-The following extension is included in some quizzes:
-
-`{{< include /_extensions/r-wasm/live/_gradethis.qmd >}}`
-
-- `_gradethis.qmd` enables automatic grading and feedback for student answers
-- This is optional and may not be used in all quizzes
-
 ### Defining Question IDs
 
 Each question must have a unique section ID. For example:
@@ -165,7 +155,6 @@ resources:
 ---
 
 {{< include /_extensions/r-wasm/live/_knitr.qmd >}}
-{{< include /_extensions/r-wasm/live/_gradethis.qmd >}}
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
@@ -195,19 +184,6 @@ How it works:
 - The page title and section titles are also hidden for a cleaner embedded view in Quercus
 
 This allows a single `.qmd` file to contain multiple questions while displaying only one question at a time inside an iframe.
-
-## Supressing Library Import Output
-
-To hide/supress library imports, nest the library calls inside `suppressMessages`. For example in a webR block,
-
-```html
-#| echo: false
-invisible(capture.output({
-  suppressMessages(library(ggplot2))
-  suppressMessages(library(skimr))
-}))
-```
-This code block supresses messages while importing the libraries ggplot2 and skimr.
 
 ## Questions and Student Code
 

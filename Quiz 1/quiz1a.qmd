@@ -10,7 +10,7 @@ resources:
 ---
 
 {{< include /_extensions/r-wasm/live/_knitr.qmd >}}
-{{< include /_extensions/r-wasm/live/_gradethis.qmd >}}
+
 ## Q1 — Create a vector {#q1}
 
 Make a vector called `my_vec` that contains the numbers updates **-10, 24, -45, 12**.

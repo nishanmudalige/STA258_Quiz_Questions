@@ -10,7 +10,7 @@ resources:
 ---
 
 {{< include /_extensions/r-wasm/live/_knitr.qmd >}}
-{{< include /_extensions/r-wasm/live/_gradethis.qmd >}}
+
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
@@ -33,13 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
     .forEach(h => h.style.display = "none");
 });
 </script>
-```{webr}
-#| echo: false
-invisible(capture.output({
-  suppressMessages(library(ggplot2))
-  suppressMessages(library(skimr))
-}))
-```
 ## Q1 — Standard Normal One-sided Probabilities {#q1a}
 
 Using the dataset `scores.csv`, compute the probability that a random student scored below 70 in Calculus. 
@@ -84,13 +77,14 @@ Hint: Use `mean()` and `sd()` to find the mean and standard deviation, and then 
 
 Using the dataset `scores.csv`, make a skim summary of the scores. Which subject has the highest mean and the lowest mean? Report your answer in the format: *highest_mean_subject, lowest_mean_subject*
 ```{webr}
-
+library(skimr)
 
 ```
 
 ```{webr}
 #| echo: false
 # solution
+# library(skimr)
 # scores <- read.csv('scores.csv')
 # skim(scores)
 ```
@@ -100,13 +94,14 @@ Using the dataset `scores.csv`, make a skim summary of the scores. Which subject
 
 Using the dataset `scores.csv`, make a skim summary of the scores. Which subject has the highest standard deviation and the lowest standard deviation? Report your answer in the format: *highest_sd_subject, lowest_sd_subject*
 ```{webr}
-
+library(skimr)
 
 ```
 
 ```{webr}
 #| echo: false
 # solution
+# library(skimr)
 # scores <- read.csv('scores.csv')
 # skim(scores)
 ```
