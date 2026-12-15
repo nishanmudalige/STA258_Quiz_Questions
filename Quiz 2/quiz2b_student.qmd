@@ -107,8 +107,10 @@ load_data$month <- factor(load_data$month, levels = month.abb)
 
 ## Q5 - Boxplot Ordered by Mean {#q5}
 
-Using the dataset `load_time.csv`, create a boxplot of `page_load_time` grouped by `month`, with the months reordered by the mean load times.
-After reordering months by their mean load times, what is the mean load time corresponding to the 5th smallest mean? *(Answers within ±0.1 will be considered correct.)*
+Using the dataset `load_time.csv`, create a boxplot of `page_load_time` grouped by `month`, with the months reordered by the median load times.
+After reordering months by their median load times, what is the median load time corresponding to the 5th smallest median? 
+
+Hint: You may find the `reorder()` function and `geom_boxplot()` helpful.
 
 ```{webr}
 # Fill in the blanks
@@ -122,7 +124,7 @@ ggplot(___, aes(x = reorder(___, ___, FUN = ___), y = ___)
 # ggplot(
 # load_data,
 # aes(
-# x = reorder(factor(month), page_load_time, FUN = mean),
+# x = reorder(factor(month), page_load_time, FUN = median),
 # y = page_load_time
 # )
 # ) +
